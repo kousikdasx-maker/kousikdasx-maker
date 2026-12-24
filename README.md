@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Kousik Das 👋
 
-<!--
-**kousikdasx-maker/kousikdasx-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub! I'm from Kolkata, West Bengal, and I'm learning video editing and web building. I'm starting a studio called **Das Motion Studio**.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎬 Learning video editing, with a goal of working with real clients
+- 🍦 [Kousik's Ice Cream](https://kousikdasx-maker.github.io/ice-cream-site/), my first practice website
+- 💻 Learning to code, one small project at a time
+
+## Contact
+
+Want to work together? Reach me here on GitHub. More coming soon!
