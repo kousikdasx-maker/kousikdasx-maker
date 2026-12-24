@@ -2,6 +2,8 @@
 
 Motion designer and video editor at **Das Motion Studio**.
 
-🎬 Follow my work on X: [@ikousikdas](https://x.com/ikousikdas)
+🎬 Studio on X: [@dasmotionstudio](https://x.com/dasmotionstudio)
+📸 Studio on Instagram: [dasmotionstudio](https://instagram.com/dasmotionstudio)
+🙋 Me on X: [@ikousikdas](https://x.com/ikousikdas)
 
 🍦 [My first practice website](https://kousikdasx-maker.github.io/ice-cream-site/)
